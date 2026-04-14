@@ -1,0 +1,17 @@
+{
+  "id": "case-wh-war-and-man-007",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-roman-rolland",
+  "sourceWorkTitle": "约翰·克利斯朵夫",
+  "sourceWorkYear": "傅雷译",
+  "type": "1to1",
+  "left": [
+    { "text": "昼夜递嬗，好似大海的潮汐。", "color": "#d10000" },
+    { "text": "流光消逝，无穷无极，莫测高深的岁月啊！", "color": "#18a957" }
+  ],
+  "right": [
+    { "text": "流光慢慢地消逝。", "color": "#2f8bd6" },
+    { "text": "昼夜递嬗，好似汪洋大海中的潮汐。", "color": "#d10000" },
+    { "text": "有了光明与黑暗的均衡的节奏，有了儿童的生命的节奏，才显出无穷无极，莫测高深的岁月。", "color": "#18a957" }
+  ]
+}

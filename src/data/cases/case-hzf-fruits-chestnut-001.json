@@ -1,0 +1,17 @@
+{
+  "id": "case-hzf-fruits-chestnut-001",
+  "workId": "work-hzf-fruits-chestnut",
+  "sourceId": "source-wang-zengqi",
+  "sourceWorkTitle": "栗子",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "栗有苞，苞外丛生硬刺。苞嫩时，看起来毛茸茸的，甚美。", "color": "#d10000" },
+    { "text": "栗子好吃苞难开，小孩子皮嫩，力气小，剥不开，只能望栗兴叹。", "color": "#d10000" },
+    { "text": "新摘的生栗子呈象牙黄，脆生生的，一口一个。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "栗有“斗”，斗外长了长长的硬刺，很扎手。", "color": "#2b8a3e" },
+    { "text": "新摘的生栗子很好吃，脆嫩，只是栗壳很不好剥，里面的内皮尤其不好去。", "color": "#2b8a3e" }
+  ]
+}

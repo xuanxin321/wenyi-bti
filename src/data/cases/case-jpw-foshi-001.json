@@ -1,0 +1,20 @@
+{
+  "id": "case-jpw-foshi-001",
+  "workId": "work-jpw-foshi",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "私语",
+  "sourceWorkYear": "1944 年 7 月《天地》第 10 期；同年收入《流言》",
+  "type": "1to1",
+  "left": [
+    { "text": "我走向了窗前，推开窗扇，", "color": null },
+    { "text": "檐前垂下的扯也扯不断那样的粗而白的雨。", "color": "#d10000" },
+    { "text": "我喃喃起来，我并不自觉我说了些什么，是一句三毛你好，是一句阿弥陀佛？在场的我的妻子给我倒了一杯水，说", "color": null },
+    { "text": "我的脸色很是可怕了。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "然而我父亲那时候打了过度的吗啡针，离死很近了。他独自坐在阳台上，头上搭一块湿手巾，两目直视，", "color": null },
+    { "text": "檐前挂下了牛筋绳索那样的粗而白的雨。", "color": "#d10000" },
+    { "text": "哗哗下着雨，听不清楚他嘴里喃喃说些什么，", "color": null },
+    { "text": "我很害怕了。", "color": "#d10000" }
+  ]
+}

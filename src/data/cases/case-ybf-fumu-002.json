@@ -1,0 +1,14 @@
+{
+  "id": "case-ybf-fumu-002",
+  "workId": "work-ybf-fumu",
+  "sourceId": "source-zhu-ziqing",
+  "sourceWorkTitle": "荷塘月色",
+  "sourceWorkYear": "具体发表信息待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "斜坡顶上有一簇簇灌木，还有几棵高大的樟树，月光是隔着树过来的，在斜坡上落下参差斑驳的黑影。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "月光是隔了树照过来的，高处丛生的灌木，落下参差的斑驳的黑影。", "color": "#d10000" }
+  ]
+}

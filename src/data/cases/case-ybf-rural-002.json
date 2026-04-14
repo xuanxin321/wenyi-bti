@@ -1,0 +1,14 @@
+{
+  "id": "case-ybf-rural-002",
+  "workId": "work-ybf-rural-life-and-death",
+  "sourceId": "source-jia-pingwa",
+  "sourceWorkTitle": "商州",
+  "sourceWorkYear": "截图标注二十一，第 169 页",
+  "type": "1to1",
+  "left": [
+    { "text": "我经常看到兵桃，他总是苦着脸，两条精瘦的黑腿在怀里抱着，脑袋就夹在腿缝中。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "董三海坐在坑沿上，哭丧着脸，两条精瘦的黑腿在怀里抱着，脑袋就夹在腿缝中抬不起来。", "color": "#d10000" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "case-jfz-protagonist-002",
+  "workId": "work-jfz-protagonist",
+  "sourceId": "source-kadare",
+  "sourceWorkTitle": "梦宫（高兴译）",
+  "sourceWorkYear": "2015",
+  "type": "1to1",
+  "left": [
+    { "text": "这时，太宰治发现，", "color": null },
+    { "text": "一个人若能控制住人类生活的幽暗领域，便能行使无边的权力。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "任何人，一旦控制住人类生活的幽暗领域，便能行使无边的权力。", "color": "#d10000" },
+    { "text": "一周又一周过去，马克·阿莱姆越来越深刻地意识到这一点。", "color": null }
+  ]
+}

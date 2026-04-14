@@ -1,0 +1,14 @@
+{
+  "id": "case-ybf-qiuyuan-001",
+  "workId": "work-ybf-qiuyuan",
+  "sourceId": "source-wang-shuo",
+  "sourceWorkTitle": "我是你爸爸",
+  "sourceWorkYear": "开篇；具体出版信息待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "有人脱掉上衣，裸着上身，随着汽车行进的节奏，他们把皮肤上的汗液毫无保留地蹭在别人身上。劣质的烟草味交织着汗臭味，熏得人只想呕吐。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "裸露着肢体的人们随着汽车行进的节奏把自己肌肤上分泌出的汗液沾染的尘埃毫无保留地蹭到其他人的肢体上。公共汽车尚未开出一站，全车男女老少已经脏得不分彼此。", "color": "#d10000" }
+  ]
+}

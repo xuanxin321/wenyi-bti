@@ -1,0 +1,15 @@
+{
+  "id": "case-wh-war-and-man-003",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-wu-zuxiang",
+  "sourceWorkTitle": "樊家铺",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "问或，看到公路边的茅舍土墙，又低又矮，大都裂开了粗阔的罅缝，有的用柱子抵着地勉强支撑着。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "茅铺约有三四十家，坐西朝东，连成长长的一排，面对着乱石砌成的大路。", "color": "#d10000" },
+    { "text": "那些低矮的土墙，大都裂开了粗阔的罅隙。有的用一支杉木抵着地。勉强支撑着；", "color": "#d10000" }
+  ]
+}

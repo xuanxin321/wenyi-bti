@@ -1,0 +1,17 @@
+{
+  "id": "case-jfz-protagonist-001",
+  "workId": "work-jfz-protagonist",
+  "sourceId": "source-dostoevsky",
+  "sourceWorkTitle": "罪与罚（岳麟译）",
+  "sourceWorkYear": "2015",
+  "type": "1to1",
+  "left": [
+    { "text": "太宰治才意识到他等待的惩罚其实早已到来，惩罚不是即刻死去，而是漫长地活着，", "color": null },
+    { "text": "在高耸的峭壁上踩着一块只容两脚站立的弹丸之地过活，周围是深渊，举头是漆黑一片，迎面是狂风暴雨，", "color": "#d10000" },
+    { "text": "内心的“罪人意识”是寂寞中唯一的玩伴。", "color": null }
+  ],
+  "right": [
+    { "text": "死刑，一小时后就要执行，他这样说或想道：", "color": null },
+    { "text": "如果他必须在高耸的峭壁上或在一块只容两脚站立的弹丸之地过活——而周围是一个深渊，一片汪洋；永远是漆黑一片；永远是孤独无依；永远是狂风暴雨。", "color": "#d10000" }
+  ]
+}

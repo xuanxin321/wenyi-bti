@@ -1,0 +1,14 @@
+{
+  "id": "case-dy-laolaile-002",
+  "workId": "work-dy-laolaile",
+  "sourceId": "source-raymond-carver",
+  "sourceWorkTitle": "待补充",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "小孩仰面躺在自己的膝盖上，用食指轻轻逗弄着小孩的下巴，并开始模仿儿语和他说话。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "弗兰已经让小孩仰面躺在自己的膝盖上了。她轻轻逗弄着小孩的下巴，并开始模仿儿语和他说话。", "color": "#2b8a3e" }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "case-wh-war-and-man-006",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-zhang-henshui",
+  "sourceWorkTitle": "丹凤街",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "近处一个小小的院落，架着横七竖八的竹竿子，胡乱晾着衣服。", "color": "#d10000" },
+    { "text": "所谓“大街”，是青石板铺的路面，不到一丈五尺宽，两旁有店铺和住房的屋檐，只露了二三尺宽的天空。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "天色还不十分晚，太阳偏在街西屋脊上，一个小小的院落，架着横七竖八的竹竿子，胡乱晾着衣服。", "color": "#d10000" },
+    { "text": "青石板铺的路面，不到一丈五尺宽，两旁店铺的屋檐，只露了一线天空。", "color": "#d10000" }
+  ]
+}

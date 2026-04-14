@@ -1,0 +1,21 @@
+{
+  "id": "case-lpy-jinkui-003",
+  "workId": "work-lpy-jinkui",
+  "sourceId": "source-gregory-david-roberts",
+  "sourceWorkTitle": "项塔兰",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "人之所以渴望爱，急切地追求爱，乃是因为爱是治疗孤单、羞愧和悲伤的唯一解药。", "color": "#d10000" },
+    { "text": "但有些情感隐藏在内心极深处，只有孤单能帮你寻回。", "color": "#d10000" },
+    { "text": "有些不为人知的过往太难堪，只有羞愧能帮你在阴影下生活。", "color": "#d10000" },
+    { "text": "有些事太令人伤心，只有心灵能替你呐喊，发泄那悲痛。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "我紧咬着牙，面对星空，闭上眼，不再抗拒，让自己沉沉睡去。", "color": null },
+    { "text": "人之所以渴望爱，急切地追求爱，乃是因为爱是治疗孤单、羞愧和悲伤的唯一解药。", "color": null },
+    { "text": "但有些情感藏在内心极深处，只有孤单能帮你寻回。", "color": null },
+    { "text": "有些不为人知的过往太难堪，只有羞愧能助你在过去的阴影下生活。", "color": null },
+    { "text": "有些事太让人伤心，只有心灵能替你呐喊，发泄那伤痛。", "color": null }
+  ]
+}

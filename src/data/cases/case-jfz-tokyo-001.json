@@ -1,0 +1,16 @@
+{
+  "id": "case-jfz-tokyo-001",
+  "workId": "work-jfz-tokyo",
+  "sourceId": "source-camus",
+  "sourceWorkTitle": "大海就在眼前（杨荣甲译）",
+  "sourceWorkYear": "2010",
+  "type": "1to1",
+  "left": [
+    { "text": "坐船离开丰岛，上岸前最后看一眼濑户内海，", "color": null },
+    { "text": "觉得海洋奇妙，它总是不断被划出道道伤痕，又总是处于完整无损的状态。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "伟大的海洋，它总是不断地被划出道道伤痕，又总是处于完整无损的状态，", "color": "#d10000" },
+    { "text": "也总是我夜间所追求的目标！", "color": null }
+  ]
+}

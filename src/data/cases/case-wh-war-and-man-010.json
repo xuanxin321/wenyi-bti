@@ -1,0 +1,14 @@
+{
+  "id": "case-wh-war-and-man-010",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-zweig",
+  "sourceWorkTitle": "一个女人一生中的二十四小时",
+  "sourceWorkYear": "纪琨译",
+  "type": "1to1",
+  "left": [
+    { "text": "眼睛看着汪精卫那双滋润白皙、秀窄修长的手，见手上的指甲放着青光，甲尖柔圆而带珠泽。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "那两只手美丽得少见，秀窄修长，却又丰润白皙，指甲放着青光、甲尖柔圆而带珠泽。", "color": "#d10000" }
+  ]
+}

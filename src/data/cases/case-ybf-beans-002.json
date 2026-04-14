@@ -1,0 +1,16 @@
+{
+  "id": "case-ybf-beans-002",
+  "workId": "work-ybf-beans-sesame-tea",
+  "sourceId": "source-huo-da",
+  "sourceWorkTitle": "穆斯林的葬礼",
+  "sourceWorkYear": "具体出版信息待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "一切都改变了，房子是用哥哥平反的钱新盖的。唯有门前老樟树，历尽磨劫，老干龙钟，仍枝叶葱茏。", "color": "#d10000" },
+    { "text": "人是世间的匆匆过客，活着只是短暂一瞬，死才是永恒。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "她看见那棵古老的槐树了，历尽劫磨，阅尽沧桑，它还活着，老干龙钟，枝叶葱茏。", "color": "#d10000" },
+    { "text": "人是世间的匆匆过客，躯体是灵魂临时的依附之所，活着只是短暂的一瞬，死后才是永生。", "color": "#d10000" }
+  ]
+}

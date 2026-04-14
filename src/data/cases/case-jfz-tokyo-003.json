@@ -1,0 +1,19 @@
+{
+  "id": "case-jfz-tokyo-003",
+  "workId": "work-jfz-tokyo",
+  "sourceId": "source-dorothy-ko",
+  "sourceWorkTitle": "闺塾师（李志生译）",
+  "sourceWorkYear": "2005",
+  "type": "1to1",
+  "left": [
+    { "text": "他是静止的，目眩的，无力的；", "color": null },
+    { "text": "而她是移动的，吃苦受累的，不能停止的，养家糊口之余还要为自己在文学史上赢得地位而奋斗。", "color": "#d10000" },
+    { "text": "黄媛介的例子不仅颠倒了中国古代的夫妻关系，而且模糊了", "color": null },
+    { "text": "良与贱的分界。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "他是静止的，而她则在路上吃苦受累，并为在文学史中赢得一席之地而奋斗。", "color": "#d10000" },
+    { "text": "黄媛介的流动性及其越出家庭的各种身份使我们对另外一套针对女性的陈旧属性产生了怀疑：", "color": null },
+    { "text": "良/贱之分。", "color": "#d10000" }
+  ]
+}

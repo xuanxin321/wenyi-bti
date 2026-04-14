@@ -1,0 +1,16 @@
+{
+  "id": "case-dy-youliangzhijia-003",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "第一炉香",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "她诧异她的心此时这般的明晰，她从来没有这么清醒过。", "color": "#d10000" },
+    { "text": "她知道自己为什么这样固执地爱着李盛，这样悄无声息地爱着。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "她诧异她的心地这般的明晰，她从来没有这样的清醒过。", "color": "#2b8a3e" },
+    { "text": "她知道她为什么这样固执地爱着乔琪。这样自卑地爱着他。", "color": "#2b8a3e" }
+  ]
+}

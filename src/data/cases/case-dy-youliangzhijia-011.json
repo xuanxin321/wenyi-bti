@@ -1,0 +1,14 @@
+{
+  "id": "case-dy-youliangzhijia-011",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-li-bihua",
+  "sourceWorkTitle": "待补充",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "万盛茶馆，门跟窗都敞着，周遭的小桌子上都是茶客，沏一壶茶，嗑着瓜子，抽着烟，眼望着里面，闹嚷嚷的。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "“春花茶馆”的周遭是小桌子，茶客沏了壶好茶，嗑着瓜子，啖着饼姐，也听听戏。", "color": "#2b8a3e" }
+  ]
+}

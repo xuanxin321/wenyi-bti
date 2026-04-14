@@ -1,0 +1,18 @@
+{
+  "id": "case-hzf-fruits-chestnut-003",
+  "workId": "work-hzf-fruits-chestnut",
+  "sourceId": "source-wang-zengqi",
+  "sourceWorkTitle": "栗子",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "栗子可以做菜，栗子鸡是名品。", "color": "#d10000" },
+    { "text": "栗子去皮壳，猪肉切块，加葱姜大蒜煸炒，放生抽，肉炒到泛黄时，加水放八角和冰糖，焖至八成熟，再放栗子继续炖至软烂，大火收汁即可。", "color": "#d10000" },
+    { "text": "肉最好选五花肉，栗须完整不碎。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "栗子可以做菜。栗子鸡是名菜，也很好做。", "color": "#2b8a3e" },
+    { "text": "鸡切块，栗子去皮壳，加葱、姜、酱油，加水淹没鸡块，鸡块熟后，下绵白糖，小火焖二十分钟即得。", "color": "#2b8a3e" },
+    { "text": "栗须完整不碎。", "color": "#2b8a3e" }
+  ]
+}

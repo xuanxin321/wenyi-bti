@@ -1,0 +1,18 @@
+{
+  "id": "case-jfz-opening-005",
+  "workId": "work-jfz-story-opening",
+  "sourceId": "source-li-ang",
+  "sourceWorkTitle": "杀夫",
+  "sourceWorkYear": "1983",
+  "type": "1to1",
+  "left": [
+    { "text": "在床上，", "color": null },
+    { "text": "他听到了丁吉花用尽残余的精力，连声惨叫，如同猪嚎。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "仍使得", "color": null },
+    { "text": "林市用尽残余的精力，连声惨叫，", "color": "#d10000" },
+    { "text": "叫声由于持续不断，据四邻说，人们听伴随在夜风怵怵声中的林市干嚎，", "color": null },
+    { "text": "恍惚还以为又是猪嚎呢！", "color": "#d10000" }
+  ]
+}

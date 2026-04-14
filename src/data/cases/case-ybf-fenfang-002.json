@@ -1,0 +1,16 @@
+{
+  "id": "case-ybf-fenfang-002",
+  "workId": "work-ybf-fenfang",
+  "sourceId": "source-wang-shuo",
+  "sourceWorkTitle": "我是你爸爸",
+  "sourceWorkYear": "按截图对应第 9 章 / 第 11 章；具体出版信息待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "那一种金黄的火苗照亮了一张含笑的脸，她心下顿时一松。", "color": "#c85a9c" },
+    { "text": "手里的水果刀动得飞快，青红相间的果皮一卷卷牵拉下来。", "color": "#c85a9c" }
+  ],
+  "right": [
+    { "text": "打火机继续点燃的那穗金黄的火苗，照亮了一张含笑光洁的小脸……", "color": "#c85a9c" },
+    { "text": "马锐在一边灯下削苹果，铿亮的水果刀光芒闪烁，青红相间的果皮一卷卷牵拉下来。", "color": "#c85a9c" }
+  ]
+}

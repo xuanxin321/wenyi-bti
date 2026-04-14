@@ -1,0 +1,16 @@
+{
+  "id": "case-gy-novel-010",
+  "workId": "work-gy-novel-001",
+  "sourceId": "source-chen-ran",
+  "sourceWorkTitle": "私人生活",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "这张白皙俊秀的脸上，鼻子挺直，牙齿雪白得如同一道闪电，且穿着讲究。", "color": "#d10000" },
+    { "text": "虽然有点发福，但怎么看都有点像美国华裔影星尊龙。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "这是一张瘦长且白皙的俊秀的脸孔，鼻子挺直，牙齿雪白得如同一道闪电。", "color": "#2b8a3e" },
+    { "text": "而且他的穿着非常讲究，身材颀长，有点像美国的那个华裔影星尊龙。", "color": "#2b8a3e" }
+  ]
+}

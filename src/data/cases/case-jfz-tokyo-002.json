@@ -1,0 +1,20 @@
+{
+  "id": "case-jfz-tokyo-002",
+  "workId": "work-jfz-tokyo",
+  "sourceId": "source-yan-lianke",
+  "sourceWorkTitle": "采访",
+  "sourceWorkYear": "2014",
+  "type": "1to1",
+  "left": [
+    {
+      "text": "一方面，中国的快速变化已经超过了作家的想象力。中国的现实和作家的想象力同时赛跑，赢的是中国的现实，输的是作家的想象力。",
+      "color": "#d10000"
+    }
+  ],
+  "right": [
+    {
+      "text": "作家的想象力和现实的复杂性进入到同一道跑道进行赛跑，跑赢的是中国现实，输掉的是中国作家的想象力。",
+      "color": "#d10000"
+    }
+  ]
+}

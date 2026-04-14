@@ -1,0 +1,20 @@
+{
+  "id": "case-hzf-fruits-chestnut-004",
+  "workId": "work-hzf-fruits-chestnut",
+  "sourceId": "source-wang-zengqi",
+  "sourceWorkTitle": "栗子",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "栗子吃不完，放入竹篮，通风挂几天。", "color": "#d10000" },
+    { "text": "风干的栗子微有皱纹，吃起来有韧性。", "color": "#d10000" },
+    { "text": "《红楼梦》中怡红院的檐下挂有一篮风干栗子。", "color": "#d10000" },
+    { "text": "“我只想风干栗子吃，你替我剥栗子，我去铺床。”", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "把栗子放在竹篮里，挂在通风的地方吹几天，就成了“风栗子”。", "color": "#2b8a3e" },
+    { "text": "风栗子肉微有皱纹，微软，吃起来更为细腻有韧性。", "color": "#2b8a3e" },
+    { "text": "怡红院的檐下是挂了一篮风栗子的。风栗子入《红楼梦》，身价就高起来，雅了。", "color": "#2b8a3e" },
+    { "text": "“我只想风干栗子吃，你替我剥栗子。”", "color": "#2b8a3e" }
+  ]
+}

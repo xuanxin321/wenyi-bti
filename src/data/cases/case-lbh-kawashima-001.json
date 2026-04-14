@@ -1,0 +1,17 @@
+{
+  "id": "case-lbh-kawashima-001",
+  "workId": "work-lbh-kawashima",
+  "sourceId": "source-zhu-ziqing",
+  "sourceWorkTitle": "说梦",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "她如常地把白天和黑夜颠倒了。", "color": "#d10000" },
+    { "text": "最难堪是将醒未醒时，残梦折磨着她，恋恋不肯串去，头痛欲裂。", "color": "#d10000" },
+    { "text": "芳子猛地拼尽力气把双眼一睁，夕阳西下了，又是新的一天。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "成夜地乱梦颠倒，醒来不知所云，恍然若失。", "color": "#d10000" },
+    { "text": "最难堪的是每早将醒未醒之际，残梦依人，戚戚不去；忽然双眼一睁，如坠深谷，万象寂然——只有一角日光在墙上痴痴地等着！", "color": "#d10000" }
+  ]
+}

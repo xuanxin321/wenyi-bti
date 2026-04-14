@@ -1,0 +1,15 @@
+{
+  "id": "case-wh-war-and-man-001",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-yu-hua",
+  "sourceWorkTitle": "难逃劫数",
+  "sourceWorkYear": "具体出处待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "她的眼睛像月光下的树影一样阴沉，里面动荡着愤怒的火焰。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "他妻子的眼睛像是月光下的树影一样阴沉。", "color": "#d10000" },
+    { "text": "森林发现妻子的眼睛已经不仅仅是阴沉了，里面开始动荡起愤怒的痛苦。", "color": "#d10000" }
+  ]
+}

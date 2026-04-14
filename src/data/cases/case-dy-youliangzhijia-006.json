@@ -1,0 +1,16 @@
+{
+  "id": "case-dy-youliangzhijia-006",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "第二炉香",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "梅格，坐在椅子上，身上兜着一件旧衣服，只露出一张苍白的脸。", "color": "#d10000" },
+    { "text": "人一动也不动，眼睛却张着，眨也不眨。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "憔细坐在藤椅上，身上兜了一条毛巾被，只露出一张苍白的脸。", "color": "#2b8a3e" },
+    { "text": "人一动也不动，眼睛却始终静静地睁着。", "color": "#2b8a3e" }
+  ]
+}

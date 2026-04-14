@@ -1,0 +1,15 @@
+{
+  "id": "case-lpy-jinkui-004",
+  "workId": "work-lpy-jinkui",
+  "sourceId": "source-fu-zhen",
+  "sourceWorkTitle": "斑马",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "有些不为人知的过往太过痛苦难堪，唯有孤独能助你活在那样的阴影之下。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "他在心房的废墟里翻找有用的材料，把愧疚打扮成另一种东西——也许是某种自我流放式的孤独——于是他才能在这片已轰然崩塌的土地上活下去。", "color": null },
+    { "text": "有些不为人知的过往太过痛苦难堪，唯有孤独能助你活在那样的阴影之下。", "color": "#d10000" }
+  ]
+}

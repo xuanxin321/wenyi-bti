@@ -1,0 +1,14 @@
+{
+  "id": "case-wh-war-and-man-008",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-shen-congwen",
+  "sourceWorkTitle": "黔小景",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "现在，坐在向西去枫桥的小轿车上，路旁的一些小小菜圃里，油菜花开得黄灿灿的，好像散碎的金子。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "两个商人脱了鞋子，到门边凳子上坐下，望到门外黄昏的景致。望到天，望到山，望到对过路旁一些小小菜圃（油菜花开得黄澄澄的，好像散碎金子）。", "color": "#d10000" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "case-lbh-life-death-bridge-001",
+  "workId": "work-lbh-life-death-bridge",
+  "sourceId": "source-qian-zhongshu",
+  "sourceWorkTitle": "围城",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "怀玉睡不着，顺窗望出去，满天的星繁密忙乱，虽然全无声息，然而又觉一天热闹意。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "他（方鸿渐伤心失眠）靠纱窗望出去。满天的星又密又忙，它们声息全无，而看来只觉得天上热闹。", "color": "#d10000" }
+  ]
+}

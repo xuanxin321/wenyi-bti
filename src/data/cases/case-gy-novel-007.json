@@ -1,0 +1,14 @@
+{
+  "id": "case-gy-novel-007",
+  "workId": "work-gy-novel-001",
+  "sourceId": "source-lin-bai",
+  "sourceWorkTitle": "瓶中之水",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "英子长得娇小玲珑，一双大眼睛水汪汪的，闪烁着光亮，格外引人注目。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "晚报来了一个女孩，长得十分娇小玲珑，眼睛水汪汪的，闪烁着某种既像光线，又像水流的东西，引人注目。", "color": "#2b8a3e" }
+  ]
+}

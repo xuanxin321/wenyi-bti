@@ -1,0 +1,16 @@
+{
+  "id": "case-dy-youliangzhijia-005",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "第一炉香",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "茉莉翻了一个身，双手合放在枕边，将头枕在上面。", "color": "#d10000" },
+    { "text": "那感觉又来了，无数带着笑闪着光的小小的快乐。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "她伏在阑干上，学着乔琪，把头枕在胳膊弯里。", "color": "#2b8a3e" },
+    { "text": "那感觉又来了，无数小小的冷冷的快乐。", "color": "#2b8a3e" }
+  ]
+}

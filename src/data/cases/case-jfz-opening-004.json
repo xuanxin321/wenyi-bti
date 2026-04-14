@@ -1,0 +1,18 @@
+{
+  "id": "case-jfz-opening-004",
+  "workId": "work-jfz-story-opening",
+  "sourceId": "source-boris-pasternak",
+  "sourceWorkTitle": "日瓦戈医生（张秉衡译）",
+  "sourceWorkYear": "1987",
+  "type": "1to1",
+  "left": [
+    { "text": "巨大的车站总是像个舞台布景，", "color": null },
+    { "text": "所有人都有着明确的目标，然而被生活的洪流汇聚在一起，", "color": "#d10000" },
+    { "text": "就变得有种戏剧性的混乱，生出许多生离死别的可能性。", "color": null }
+  ],
+  "right": [
+    { "text": "世界上任何个人的独自活动，", "color": null },
+    { "text": "都是清醒而目标明确的，然而一旦被生活的洪流汇聚在一起，", "color": "#d10000" },
+    { "text": "就变得混沌不清了。人们日复一日地操心。", "color": null }
+  ]
+}

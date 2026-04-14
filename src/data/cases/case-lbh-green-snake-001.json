@@ -1,0 +1,16 @@
+{
+  "id": "case-lbh-green-snake-001",
+  "workId": "work-lbh-green-snake",
+  "sourceId": "source-shen-congwen",
+  "sourceWorkTitle": "边城",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "雨后的月光，清如白银。", "color": "#d10000" },
+    { "text": "草丛中有虫声繁密，如另一场急雨。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "月光如银子，无处不可照及，山上篁竹在月光下皆成为黑色。", "color": "#d10000" },
+    { "text": "身边草丛中虫声繁密如落雨。", "color": "#d10000" }
+  ]
+}

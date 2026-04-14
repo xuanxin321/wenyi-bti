@@ -1,0 +1,16 @@
+{
+  "id": "case-gy-novel-006",
+  "workId": "work-gy-novel-001",
+  "sourceId": "source-lin-bai",
+  "sourceWorkTitle": "瓶中之水",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "颜泗仙这个名字，多年来就像一个仙女，洁白轻盈地在李从林头顶飘飞、浮动。", "color": "#d10000" },
+    { "text": "李从林有时会莫名其妙地吟诵这个名字，有时又仿佛看到她的眼睛在黑夜里成为一道永不消逝的电波。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "她的名字像洁白轻盈的花瓣载着她在我的头顶飘飞、浮动。", "color": "#2b8a3e" },
+    { "text": "我反复吟诵这个名字，看见她的眼睛在黑夜里成为一道永不消失的闪电。", "color": "#2b8a3e" }
+  ]
+}

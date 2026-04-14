@@ -1,0 +1,16 @@
+{
+  "id": "case-gy-novel-012",
+  "workId": "work-gy-novel-001",
+  "sourceId": "source-chen-ran",
+  "sourceWorkTitle": "私人生活",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "她毫无准备地陷入了一种境地，肉体和她的内心相互疏离。", "color": "#d10000" },
+    { "text": "她仿佛是自己之外的另一个人，一个完全被魔鬼的快乐支配的人。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "她毫无准备地就陷入了这一境地。在这一刻，她的肉体和她的内心相互疏离。", "color": "#2b8a3e" },
+    { "text": "她是自己之外的另外的一个人，一个完全被魔鬼的快乐所支配的肉体。", "color": "#2b8a3e" }
+  ]
+}

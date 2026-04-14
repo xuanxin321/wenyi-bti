@@ -1,0 +1,16 @@
+{
+  "id": "case-lbh-qinyong-001",
+  "workId": "work-lbh-qinyong",
+  "sourceId": "source-turgenev",
+  "sourceWorkTitle": "前夜",
+  "sourceWorkYear": "丽尼译本",
+  "type": "1to1",
+  "left": [
+    { "text": "太阳尚没升起呢，空气中荡漾着破晓前的寒气。", "color": "#d10000" },
+    { "text": "天际有颗巨大的晨星，如同举世孤寂的眯的独眼。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "太阳还没有升起，可是，空气里却已弥漫着寒气。", "color": "#d10000" },
+    { "text": "天际，一颗巨大的最后的晨星正凝视着，有如一只孤寂的眼睛。", "color": "#d10000" }
+  ]
+}

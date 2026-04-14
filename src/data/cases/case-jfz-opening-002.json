@@ -1,0 +1,19 @@
+{
+  "id": "case-jfz-opening-002",
+  "workId": "work-jfz-story-opening",
+  "sourceId": "source-amos-oz",
+  "sourceWorkTitle": "爱与黑暗的故事（钟志清译）",
+  "sourceWorkYear": "2007",
+  "type": "1to1",
+  "left": [
+    {
+      "text": "过去总是苍白的，现在微笑的面颊上露出以前从未有过的粉红，浑身散发出剃须水和发胶的香味。",
+      "color": "#d10000"
+    }
+  ],
+  "right": [
+    { "text": "随着时光的流逝，爷爷微笑着的面颊露出以前从未有过的粉红，", "color": "#d10000" },
+    { "text": "打扮得整整齐齐，", "color": null },
+    { "text": "浑身散发出香波、爽身粉和剃须水的气味。", "color": "#d10000" }
+  ]
+}

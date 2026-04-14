@@ -1,0 +1,16 @@
+{
+  "id": "case-wh-war-and-man-002",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-chuan-duan-kangcheng",
+  "sourceWorkTitle": "雪国",
+  "sourceWorkYear": "叶渭渠、唐月梅译本",
+  "type": "1to1",
+  "left": [
+    { "text": "她那镶嵌在两道微微下弯的眉毛下的眼睛看稿时全神贯注。", "color": "#d10000" },
+    { "text": "玲珑而悬直的鼻梁，给人正直、洁净的印象。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "玲珑而悬直的鼻梁，虽嫌单薄些，但在下方搭配着的小巧的紧闭的柔唇，却宛如美极了的水蛭环节，光滑而伸缩自如。", "color": "#d10000" },
+    { "text": "两只眼睛，眼梢不翘起也不垂下，简直像有意描直了似的，虽逗人发笑，却恰到好处地镶嵌在两道微微下弯的浓密的短眉毛下。", "color": "#d10000" }
+  ]
+}

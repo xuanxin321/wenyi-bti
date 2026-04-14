@@ -1,0 +1,16 @@
+{
+  "id": "case-dy-youliangzhijia-007",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "小艾",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "桌上的一只茶杯不知是什么时候被带翻的，滚到了地上。", "color": "#d10000" },
+    { "text": "茶水蜿蜒在青砖地上，留下一条暗灰色形迹。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "也不知道什么时候桌上的一只茶杯给带翻了，滚到地下去。", "color": "#2b8a3e" },
+    { "text": "蜿蜒一线的茶汁慢慢地流过来，亮晶晶地在地板上爬着。", "color": "#2b8a3e" }
+  ]
+}

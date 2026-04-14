@@ -1,0 +1,14 @@
+{
+  "id": "case-dy-youliangzhijia-015",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-zhang-chengzhi",
+  "sourceWorkTitle": "待补充",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "他思念的亲人，他咀嚼的艰难生活，他沉默忍受的缺憾、歉疚和内心的创痛，都随他一起消失在贫瘠的黄土地里。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "他在细细地回忆往事，思念亲人，咀嚼艰难的生活。他淡漠地忍受着缺憾、歉疚和内心的创痛。", "color": "#2b8a3e" }
+  ]
+}

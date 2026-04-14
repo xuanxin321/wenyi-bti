@@ -1,0 +1,18 @@
+{
+  "id": "case-jfz-stars-003",
+  "workId": "work-jfz-stars",
+  "sourceId": "source-chekhov",
+  "sourceWorkTitle": "带小狗的女人（汝龙译）",
+  "sourceWorkYear": "1899",
+  "type": "1to1",
+  "left": [
+    { "text": "不，我一直觉得自己像一只鸟，被丈夫抓住，硬和他关在一只笼子里。", "color": "#d10000" },
+    { "text": "而下午在客厅，左伊和丈夫对视的眼神让我意识到，", "color": null },
+    { "text": "丈夫和左伊才是两只鸟，一雌一雄，被人捉住，硬关在两只笼子里。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "他感到待在娜杰日达身旁就像跟她一块儿被人关在同一只笼子里似的。", "color": "#d10000" },
+    { "text": "已经娶了妻子，她也已经嫁了丈夫；", "color": null },
+    { "text": "他们仿佛是两只候鸟，一雌一雄，被人捉住，硬关在两只笼子里。", "color": "#d10000" }
+  ]
+}

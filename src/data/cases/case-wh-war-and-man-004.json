@@ -1,0 +1,15 @@
+{
+  "id": "case-wh-war-and-man-004",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-wu-zuxiang",
+  "sourceWorkTitle": "蒙竹山房",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "忘不了月亮透过百叶窗和一阵飒飒的风摇竹枝声；", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "月光透过百叶窗，映照得满屋凄幽。", "color": "#d10000" },
+    { "text": "一阵飒飒的风摇竹声后，忽然听得窗外有脚步之声。", "color": "#d10000" }
+  ]
+}

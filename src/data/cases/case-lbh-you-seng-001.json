@@ -1,0 +1,17 @@
+{
+  "id": "case-lbh-you-seng-001",
+  "workId": "work-lbh-you-seng",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "小艾",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "内坛上一盏硕大的长明灯，映照着两侧的“水陆画像”。", "color": null },
+    { "text": "如微波颤动的喃喃音调，夹杂慈悲而神秘的招引。一起一落。", "color": "#d10000" },
+    { "text": "香烟在半空织成一张白网。", "color": "#d98de0" }
+  ],
+  "right": [
+    { "text": "远远听见隔壁的和尚念经，那波颤的喃喃音调，夹杂着神秘的印度语，高音与低音唱和着一起一落，叮呀噹呀敲着磬铃鼓钹。", "color": "#d10000" },
+    { "text": "那音乐仿佛把半边天空都笼罩住了，听着只觉得惘惘的，有一种奇异的哀愁。", "color": "#d98de0" }
+  ]
+}

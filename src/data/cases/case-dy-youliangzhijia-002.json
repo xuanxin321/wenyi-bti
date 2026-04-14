@@ -1,0 +1,14 @@
+{
+  "id": "case-dy-youliangzhijia-002",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "第一炉香",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "茉莉说：“这儿的人讲究血统，血统观念极深，换个地方，界限该不会这么严重吧。中国那么大，人那么多，总不见得没有一块容我的地方。”说着，眼圈儿上的红晕更深了一层。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "“香港。这儿殖民地的空气太浓厚了；换个地方，种族的界限该不会这么严重罢？总不见得普天下就没有我们安身立命的地方。”说着，眼圈儿上的红晕更深了一层。", "color": "#2b8a3e" }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "case-dy-youliangzhijia-008",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-zhang-ailing",
+  "sourceWorkTitle": "待补充（张爱玲小说）",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "一手搭在扁担上，一手缩在棉袄袖里，穿旧的棉袄两袖弯弯的。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "一手搭在扁担上，一手缩在棉袄袖里，两袖弯弯的。", "color": "#2b8a3e" }
+  ]
+}

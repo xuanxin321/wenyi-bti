@@ -1,0 +1,14 @@
+{
+  "id": "case-dy-youliangzhijia-014",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-annie-baby",
+  "sourceWorkTitle": "庐山",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "在各自粉饰的外表下有着千疮百孔的人生和无能为力的暗黑深渊。都一样，没什么特别。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "所有人都是一样。在各自粉饰的外表下有着千疮百孔的人生和暗黑深渊。如果了知这些，不会觉得自己特别，也不会觉得无辜。", "color": "#2b8a3e" }
+  ]
+}

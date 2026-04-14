@@ -1,0 +1,14 @@
+{
+  "id": "case-dy-youliangzhijia-010",
+  "workId": "work-dy-youliangzhijia",
+  "sourceId": "source-li-bihua",
+  "sourceWorkTitle": "待补充",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "清秋幽幽的月亮，不知踪迹，天上的星斗，也被漆黑的夜给遮住了。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "清秋幽幽的月亮，不知踪迹，天上的星斗，也躲入漆黑的大幕后似的。", "color": "#2b8a3e" }
+  ]
+}

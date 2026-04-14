@@ -1,0 +1,20 @@
+{
+  "id": "case-jfz-stars-002",
+  "workId": "work-jfz-stars",
+  "sourceId": "source-kobayashi-taizo",
+  "sourceWorkTitle": "醉步男（丁丁虫译）",
+  "sourceWorkYear": "2019",
+  "type": "1to1",
+  "left": [
+    {
+      "text": "因为当我回到过去的时候，那一点之后的日子就幻化成了无边无际的波函数的海洋，无数种非实在化的可能重新叠加在一起。",
+      "color": "#d10000"
+    }
+  ],
+  "right": [
+    {
+      "text": "确实，当我回到过去的时候，那一点之后的日子应该都幻化成了无边无际的波函数的海洋，无数种非实在化的可能性重新叠加在一起了。",
+      "color": "#d10000"
+    }
+  ]
+}

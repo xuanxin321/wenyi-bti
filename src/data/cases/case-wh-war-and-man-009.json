@@ -1,0 +1,17 @@
+{
+  "id": "case-wh-war-and-man-009",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-guo-feng",
+  "sourceWorkTitle": "夜霜",
+  "sourceWorkYear": "1978 年",
+  "type": "1to1",
+  "left": [
+    { "text": "早上起来后，散步到野外，见稻草垛上凝结着白霜，池沼边的草地、村舍的木棚、篱笆上也凝结着白霜。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "我沿着溪边的小径，要走回到村里去。", "color": "#d10000" },
+    { "text": "我看见稻草垛上，凝结着白霜。", "color": "#d10000" },
+    { "text": "我看见池沼边的草地上，凝结着白霜。", "color": "#d10000" },
+    { "text": "我看见村庄的木棚、篱笆，凝结着白霜。", "color": "#d10000" }
+  ]
+}

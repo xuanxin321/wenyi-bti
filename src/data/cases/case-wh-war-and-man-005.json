@@ -1,0 +1,14 @@
+{
+  "id": "case-wh-war-and-man-005",
+  "workId": "work-wh-war-and-man",
+  "sourceId": "source-zhu-guangqian",
+  "sourceWorkTitle": "悲剧心理学",
+  "sourceWorkYear": "具体版本待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "宇宙之间有一种人的意志无法控制、人的理性也无法理解的力量，这种力量不问善恶是非的区别，把好人和坏人一概摧毁。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "悲剧往往使我们觉得，宇宙之间有一种人的意志无法控制、人的理性也无法理解的力量，这种力量不问善恶是非的区别，把好人和坏人一概摧毁。", "color": "#d10000" }
+  ]
+}

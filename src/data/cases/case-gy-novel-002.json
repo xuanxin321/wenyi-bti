@@ -1,0 +1,14 @@
+{
+  "id": "case-gy-novel-002",
+  "workId": "work-gy-novel-001",
+  "sourceId": "source-chen-ran",
+  "sourceWorkTitle": "私人生活",
+  "sourceWorkYear": "待补充",
+  "type": "1to1",
+  "left": [
+    { "text": "那时候蒙蒙热衷素食，固执而偏见地认为只有素食，才不会把人的肉体与精神搅和浑浊，目光才会保持明澈、亮丽。", "color": "#d10000" }
+  ],
+  "right": [
+    { "text": "我热衷素食，几乎是一个素食主义者，因为我固执而偏见地认定，只有素食，才不会把人的肉体与精神搅和浑浊，目光才会保持明澈、靓丽。", "color": "#2b8a3e" }
+  ]
+}

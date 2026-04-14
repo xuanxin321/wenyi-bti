@@ -1,0 +1,542 @@
+[
+  {
+    "id": "author-jiang-fangzhou",
+    "catalogCode": "CAT-JFZ",
+    "name": "蒋方舟",
+    "born": "1989",
+    "died": null,
+    "profileTag": "中国作家 / 评论人",
+    "region": "散文 / 评论 / 非虚构",
+    "updatedAt": "2026-04-12",
+    "bio": "蒋方舟，1989 年生于湖北襄阳，少年成名，九岁开始写作，十一岁因《正在发育》受到关注。此后长期活跃于文学与公共写作现场，曾任《新周刊》副主编，著有《我承认我不曾历经沧桑》《东京一年》《主人公》等，文字兼具自述、评论与观察气质。",
+    "achievements": ["《正在发育》", "《东京一年》", "《主人公》"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-jfz-story-opening",
+        "title": "故事的结局早已写在开头",
+        "year": "2015",
+        "updatedAt": "2026-04-12",
+        "bio": "根据当前截图材料，已先整理出 5 组相关对比案例。",
+        "cases": [
+          "case-jfz-opening-001",
+          "case-jfz-opening-002",
+          "case-jfz-opening-003",
+          "case-jfz-opening-004",
+          "case-jfz-opening-005"
+        ]
+      },
+      {
+        "id": "work-jfz-stars",
+        "title": "和唯一知道星星为什么会发光的人一起散步",
+        "year": "2020",
+        "updatedAt": "2026-04-12",
+        "bio": "根据当前截图材料，已先整理出 3 组相关对比案例。",
+        "cases": [
+          "case-jfz-stars-001",
+          "case-jfz-stars-002",
+          "case-jfz-stars-003"
+        ]
+      },
+      {
+        "id": "work-jfz-tokyo",
+        "title": "东京一年",
+        "year": "2017",
+        "updatedAt": "2026-04-12",
+        "bio": "根据当前截图材料，已先整理出 4 组相关对比案例。",
+        "cases": [
+          "case-jfz-tokyo-001",
+          "case-jfz-tokyo-002",
+          "case-jfz-tokyo-003",
+          "case-jfz-tokyo-004"
+        ]
+      },
+      {
+        "id": "work-jfz-protagonist",
+        "title": "主人公",
+        "year": "2023",
+        "updatedAt": "2026-04-12",
+        "bio": "根据当前截图材料，已先整理出 2 组相关对比案例。",
+        "cases": [
+          "case-jfz-protagonist-001",
+          "case-jfz-protagonist-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "author-jia-qianqian",
+    "catalogCode": "CAT-JQQ",
+    "name": "贾浅浅",
+    "born": "1979",
+    "died": null,
+    "profileTag": "中国诗人 / 学者",
+    "region": "诗歌 / 散文 / 学术写作",
+    "updatedAt": "2026-04-12",
+    "bio": "贾浅浅，1979 年生，诗人、文学研究者，西北大学文学院副教授，中国现当代文学博士。长期写作诗歌、散文与评论，出版有《第一百个夜晚》等诗文集，也有论文发表于文学研究刊物；其写作常在口语、身体经验与地方感之间寻找节奏。",
+    "achievements": ["西北大学文学院副教授", "《第一百个夜晚》", "中国现当代文学博士"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-jqq-paradise-bird",
+        "title": "天堂鸟",
+        "year": "2018",
+        "updatedAt": "2026-04-12",
+        "bio": "截图页标注日期为 2018-12-08，当前先按单篇文本录入。",
+        "cases": ["case-jqq-paradise-bird-001"]
+      },
+      {
+        "id": "work-jqq-provence",
+        "title": "普罗旺斯",
+        "year": "待补充",
+        "updatedAt": "2026-04-12",
+        "bio": "当前先按截图中的单篇文本录入，具体出处待补充。",
+        "cases": ["case-jqq-provence-001"]
+      },
+      {
+        "id": "work-jqq-whirlpool",
+        "title": "漩涡",
+        "year": "待补充",
+        "updatedAt": "2026-04-12",
+        "bio": "当前先按截图中的单篇文本录入，具体出处待补充。",
+        "cases": ["case-jqq-whirlpool-001"]
+      },
+      {
+        "id": "work-jqq-sunset",
+        "title": "落日时分",
+        "year": "2018",
+        "updatedAt": "2026-04-12",
+        "bio": "截图页标注日期为 2018-11-29，当前先按单篇文本录入。",
+        "cases": ["case-jqq-sunset-001"]
+      },
+      {
+        "id": "work-jqq-anna-karenina",
+        "title": "安娜·卡列尼娜",
+        "year": "2018",
+        "updatedAt": "2026-04-12",
+        "bio": "截图页标注日期为 2018-10-08，当前先按单篇文本录入。",
+        "cases": ["case-jqq-anna-karenina-001"]
+      },
+      {
+        "id": "work-jqq-surrender",
+        "title": "屈服",
+        "year": "2018",
+        "updatedAt": "2026-04-12",
+        "bio": "截图页标注日期为 2018-12-08，当前先按单篇文本录入。",
+        "cases": ["case-jqq-surrender-001"]
+      },
+      {
+        "id": "work-jqq-bronze",
+        "title": "青铜",
+        "year": "待补充",
+        "updatedAt": "2026-04-12",
+        "bio": "当前先按截图中的单篇文本录入，具体出处待补充。",
+        "cases": ["case-jqq-bronze-001"]
+      },
+      {
+        "id": "work-jqq-painting-study",
+        "title": "文学视域下贾平凹绘画艺术研究",
+        "year": "2014",
+        "updatedAt": "2026-04-12",
+        "bio": "《文艺争鸣》2014 年 7 月，当前已整理出 7 组论文比对案例。",
+        "cases": [
+          "case-jqq-painting-study-001",
+          "case-jqq-painting-study-002",
+          "case-jqq-painting-study-003",
+          "case-jqq-painting-study-004",
+          "case-jqq-painting-study-005",
+          "case-jqq-painting-study-006",
+          "case-jqq-painting-study-007"
+        ]
+      },
+      {
+        "id": "work-jqq-poetry-form",
+        "title": "诗歌：呈现生命的独特方式",
+        "year": "2020",
+        "updatedAt": "2026-04-12",
+        "bio": "《文艺争鸣》2020 年 8 月，当前已整理出 5 组诗歌评论比对案例。",
+        "cases": [
+          "case-jqq-poetry-form-001",
+          "case-jqq-poetry-form-002",
+          "case-jqq-poetry-form-003",
+          "case-jqq-poetry-form-004",
+          "case-jqq-poetry-form-005"
+        ]
+      },
+      {
+        "id": "work-jqq-meaning-of-life",
+        "title": "生命的言说与意义——试论贾平凹书画艺术",
+        "year": "2009",
+        "updatedAt": "2026-04-12",
+        "bio": "陕西师范大学硕士毕业论文，当前已整理出 2 组论文比对案例。",
+        "cases": [
+          "case-jqq-meaning-of-life-001",
+          "case-jqq-meaning-of-life-002"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "author-jia-pingwa",
+    "catalogCode": "CAT-JPW",
+    "name": "贾平凹",
+    "born": "1952",
+    "died": null,
+    "profileTag": "中国作家",
+    "region": "小说 / 散文 / 评论",
+    "updatedAt": "2026-04-12",
+    "bio": "贾平凹，1952 年生于陕西丹凤，是当代中文写作中极具辨识度的作家之一，兼擅小说、散文与书画评论。著有《废都》《秦腔》《古炉》《浮躁》等，曾获茅盾文学奖与法兰西文学艺术骑士勋章，作品以浓重乡土气息、民间语言和世情观察著称。",
+    "achievements": ["茅盾文学奖", "《废都》", "《秦腔》"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-jpw-wangyu",
+        "title": "王愚",
+        "year": "1991",
+        "updatedAt": "2026-04-12",
+        "bio": "当前先按截图中的单组比对材料录入。",
+        "cases": ["case-jpw-wangyu-001"]
+      },
+      {
+        "id": "work-jpw-foshi",
+        "title": "佛事",
+        "year": "1991",
+        "updatedAt": "2026-04-12",
+        "bio": "当前先按截图中的单组比对材料录入。",
+        "cases": ["case-jpw-foshi-001"]
+      },
+      {
+        "id": "work-jpw-erhu",
+        "title": "听金伟演奏二胡",
+        "year": "1991",
+        "updatedAt": "2026-04-12",
+        "bio": "当前先按截图中的单组比对材料录入。",
+        "cases": ["case-jpw-erhu-001"]
+      }
+    ]
+  },
+  {
+    "id": "author-yang-benfen",
+    "catalogCode": "CAT-YBF",
+    "name": "杨本芬",
+    "born": "1940",
+    "died": null,
+    "profileTag": "中国作家",
+    "region": "小说 / 回忆书写 / 非虚构",
+    "updatedAt": "2026-04-12",
+    "bio": "杨本芬，1940 年生于湖南湘阴，八十岁出版《秋园》后进入大众视野。她以母女记忆、家族命运与女性处境为核心，陆续写出《浮木》《我本芬芳》《豆子芝麻茶》等作品，被并称为“看见女性三重奏”，文字质朴克制，却有很强的情感穿透力。",
+    "achievements": ["《秋园》", "《浮木》", "《我本芬芳》"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-ybf-beans-sesame-tea",
+        "title": "豆子芝麻茶",
+        "year": "待补充",
+        "updatedAt": "2026-04-12",
+        "bio": "当前已先按截图整理出 3 组比对案例。",
+        "cases": [
+          "case-ybf-beans-001",
+          "case-ybf-beans-002",
+          "case-ybf-beans-003"
+        ]
+      },
+      {
+        "id": "work-ybf-qiuyuan",
+        "title": "秋园",
+        "year": "2020",
+        "updatedAt": "2026-04-12",
+        "bio": "当前已先按截图整理出 4 组比对案例。",
+        "cases": [
+          "case-ybf-qiuyuan-001",
+          "case-ybf-qiuyuan-002",
+          "case-ybf-qiuyuan-003",
+          "case-ybf-qiuyuan-004"
+        ]
+      },
+      {
+        "id": "work-ybf-fenfang",
+        "title": "我本芬芳",
+        "year": "待补充",
+        "updatedAt": "2026-04-12",
+        "bio": "当前已先按截图整理出 4 组比对案例。",
+        "cases": [
+          "case-ybf-fenfang-001",
+          "case-ybf-fenfang-002",
+          "case-ybf-fenfang-003",
+          "case-ybf-fenfang-004"
+        ]
+      },
+      {
+        "id": "work-ybf-fumu",
+        "title": "浮木",
+        "year": "待补充",
+        "updatedAt": "2026-04-12",
+        "bio": "当前已先按截图整理出 2 组比对案例。",
+        "cases": [
+          "case-ybf-fumu-001",
+          "case-ybf-fumu-002"
+        ]
+      },
+      {
+        "id": "work-ybf-rural-life-and-death",
+        "title": "乡间生死",
+        "year": "2006",
+        "updatedAt": "2026-04-12",
+        "bio": "《红豆》2006 年 9 月所见材料，当前已先按截图整理出 7 组比对案例。",
+        "cases": [
+          "case-ybf-rural-001",
+          "case-ybf-rural-002",
+          "case-ybf-rural-003",
+          "case-ybf-rural-004",
+          "case-ybf-rural-005",
+          "case-ybf-rural-006",
+          "case-ybf-rural-007"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "author-li-bihua",
+    "catalogCode": "CAT-LBH",
+    "name": "李碧华",
+    "born": null,
+    "died": null,
+    "profileTag": "中国香港作家 / 编剧",
+    "region": "小说 / 传奇叙事 / 都市志异",
+    "updatedAt": "2026-04-13",
+    "bio": "李碧华，本名李白，香港作家、编剧，以冷艳、辛辣、奇诡的叙事风格闻名华语文学与电影界。著有《胭脂扣》《霸王别姬》《青蛇》《诱僧》等，多部作品被改编为经典电影；她常以都市传奇、历史幽影与情欲执念书写人性深处的欲望与宿命。",
+    "achievements": ["《胭脂扣》", "《霸王别姬》", "《青蛇》"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-lbh-pan-jinlian",
+        "title": "潘金莲之前世今生",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 2 组比对案例。",
+        "cases": [
+          "case-lbh-pan-jinlian-001",
+          "case-lbh-pan-jinlian-002"
+        ]
+      },
+      {
+        "id": "work-lbh-life-death-bridge",
+        "title": "生死桥",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 1 组比对案例。",
+        "cases": ["case-lbh-life-death-bridge-001"]
+      },
+      {
+        "id": "work-lbh-qinyong",
+        "title": "秦俑",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 1 组比对案例。",
+        "cases": ["case-lbh-qinyong-001"]
+      },
+      {
+        "id": "work-lbh-you-seng",
+        "title": "诱僧",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 1 组比对案例。",
+        "cases": ["case-lbh-you-seng-001"]
+      },
+      {
+        "id": "work-lbh-kawashima",
+        "title": "满洲国妖艳——川岛芳子",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 1 组比对案例。",
+        "cases": ["case-lbh-kawashima-001"]
+      },
+      {
+        "id": "work-lbh-green-snake",
+        "title": "青蛇",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 1 组比对案例。",
+        "cases": ["case-lbh-green-snake-001"]
+      }
+    ]
+  },
+  {
+    "id": "author-wang-huo",
+    "catalogCode": "CAT-WH",
+    "name": "王火",
+    "born": "1924",
+    "died": null,
+    "profileTag": "中国作家",
+    "region": "小说 / 时代叙事 / 历史书写",
+    "updatedAt": "2026-04-13",
+    "bio": "王火，本名王洪溥，1924 年生于上海，祖籍江苏如东，是以历史叙事见长的重要小说家。长篇《战争和人》以抗战与时代剧变为背景，获第四届茅盾文学奖和国家图书奖；其写作重视史料根基、现实纹理与人物群像，在当代战争题材叙事中影响深远。",
+    "achievements": ["第四届茅盾文学奖", "《战争和人》", "国家图书奖"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-wh-war-and-man",
+        "title": "战争和人",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 10 组比对案例，来源涵盖小说、散文、翻译文学与理论文字。",
+        "cases": [
+          "case-wh-war-and-man-001",
+          "case-wh-war-and-man-002",
+          "case-wh-war-and-man-003",
+          "case-wh-war-and-man-004",
+          "case-wh-war-and-man-005",
+          "case-wh-war-and-man-006",
+          "case-wh-war-and-man-007",
+          "case-wh-war-and-man-008",
+          "case-wh-war-and-man-009",
+          "case-wh-war-and-man-010"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "author-lin-peiyuan",
+    "catalogCode": "CAT-LPY",
+    "name": "林培源",
+    "born": "1987",
+    "died": null,
+    "profileTag": "中国青年作家",
+    "region": "小说 / 青年叙事",
+    "updatedAt": "2026-04-13",
+    "bio": "林培源，1987 年生于广东汕头澄海，青年作家、评论者，曾在清华大学中文系深造。早年获新概念作文大赛一等奖，后以《小镇生活指南》《一个青年小说家的肖像》等作品受到关注，小说多从潮汕经验、青年处境与小城气息切入，语言清峻而有层次。",
+    "achievements": ["新概念作文大赛一等奖", "《小镇生活指南》", "《一个青年小说家的肖像》"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-lpy-jinkui",
+        "title": "锦葵",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 4 组比对案例。",
+        "cases": [
+          "case-lpy-jinkui-001",
+          "case-lpy-jinkui-002",
+          "case-lpy-jinkui-003",
+          "case-lpy-jinkui-004"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "author-ding-yan",
+    "catalogCode": "CAT-DY",
+    "name": "丁颜",
+    "born": "1990",
+    "died": null,
+    "profileTag": "中国作家 / 东乡族",
+    "region": "小说 / 边地经验 / 青年叙事",
+    "updatedAt": "2026-04-13",
+    "bio": "丁颜，1990 年生于甘肃临潭，东乡族青年作家，近年以小说集《烟雾镇》等作品进入文学现场，并获第二届“《钟山》之星”文学奖年度青年佳作奖。她的写作常把城市视角与故乡经验并置，关注西北边地、族群记忆与年轻一代的精神处境。",
+    "achievements": ["《烟雾镇》", "第二届“《钟山》之星”文学奖", "东乡族青年作家"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-dy-laolaile",
+        "title": "老来了",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前已先按截图整理出 2 组比对案例。",
+        "cases": [
+          "case-dy-laolaile-001",
+          "case-dy-laolaile-002"
+        ]
+      },
+      {
+        "id": "work-dy-youliangzhijia",
+        "title": "有粮之家",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前先根据截图整理出 15 组比对案例，来源涉及张爱玲、李碧华、亦舒、安妮宝贝与张承志等作家的小说或散文段落。",
+        "cases": [
+          "case-dy-youliangzhijia-001",
+          "case-dy-youliangzhijia-002",
+          "case-dy-youliangzhijia-003",
+          "case-dy-youliangzhijia-004",
+          "case-dy-youliangzhijia-005",
+          "case-dy-youliangzhijia-006",
+          "case-dy-youliangzhijia-007",
+          "case-dy-youliangzhijia-008",
+          "case-dy-youliangzhijia-009",
+          "case-dy-youliangzhijia-010",
+          "case-dy-youliangzhijia-011",
+          "case-dy-youliangzhijia-012",
+          "case-dy-youliangzhijia-013",
+          "case-dy-youliangzhijia-014",
+          "case-dy-youliangzhijia-015"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "author-hu-zhufeng",
+    "catalogCode": "CAT-HZF",
+    "name": "胡竹峰",
+    "born": "1984",
+    "died": null,
+    "profileTag": "中国散文家",
+    "region": "散文 / 随笔 / 文化笔记",
+    "updatedAt": "2026-04-13",
+    "bio": "胡竹峰，1984 年生于安徽，是当代颇具辨识度的散文家，现任安徽省作家协会副主席。出版有《雪下了一夜》《中国文章》《惜字亭下》《唐人故事集》等三十余种作品，其文章深受古典文脉滋养，兼具书卷气、烟火气与器物之美，常在日常细部中写出中国文章的余韵。",
+    "achievements": ["安徽省作家协会副主席", "《中国文章》", "《雪下了一夜》"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-hzf-fruits-chestnut",
+        "title": "梨桃杏和苹果与栗子",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前先根据截图整理出 5 组比对案例，前 4 组集中对应汪曾祺《栗子》，另有 1 组对应《晚饭花集》自序。",
+        "cases": [
+          "case-hzf-fruits-chestnut-001",
+          "case-hzf-fruits-chestnut-002",
+          "case-hzf-fruits-chestnut-003",
+          "case-hzf-fruits-chestnut-004",
+          "case-hzf-fruits-chestnut-005"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "author-gu-yan",
+    "catalogCode": "CAT-GY",
+    "name": "顾艳",
+    "born": null,
+    "died": null,
+    "profileTag": "旅美华文作家",
+    "region": "小说 / 散文 / 女性叙事",
+    "updatedAt": "2026-04-13",
+    "bio": "顾艳，旅美华文作家，早年在杭州写诗，后长期以中文写作小说、散文与诗歌，现多书写女性经验与海外生活。著有《杭州女人》等作品，曾任美中作家协会会长；她的叙事常在都市记忆、情感困局与女性命运之间展开，兼具抒情性与现实感。",
+    "achievements": ["《杭州女人》", "旅美华文作家", "曾任美中作家协会会长"],
+    "avatar": null,
+    "works": [
+      {
+        "id": "work-gy-novel-001",
+        "title": "待补充（顾艳小说）",
+        "year": "待补充",
+        "updatedAt": "2026-04-13",
+        "bio": "当前先根据截图整理出 13 组比对案例；来源作者主要为陈染与林白，个别林白文本篇名在截图中未完整露出，暂按待补充保留。",
+        "cases": [
+          "case-gy-novel-001",
+          "case-gy-novel-002",
+          "case-gy-novel-003",
+          "case-gy-novel-004",
+          "case-gy-novel-005",
+          "case-gy-novel-006",
+          "case-gy-novel-007",
+          "case-gy-novel-008",
+          "case-gy-novel-009",
+          "case-gy-novel-010",
+          "case-gy-novel-011",
+          "case-gy-novel-012",
+          "case-gy-novel-013"
+        ]
+      }
+    ]
+  }
+]
